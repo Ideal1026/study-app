@@ -1,0 +1,71 @@
+{
+ "courses": [
+  {
+   "id": "macro",
+   "name": "宏观",
+   "full": "AE6102 Advanced Macroeconomic Theory",
+   "lectures": [
+    {
+     "id": "l1",
+     "no": 1,
+     "title": "Introducing the IS–MP–PC Model",
+     "cn": "引入 IS–MP–PC 模型",
+     "notes": "courses/macro/l1.json",
+     "ps": null
+    },
+    {
+     "id": "l2",
+     "no": 2,
+     "title": "Analysing the IS–MP–PC Model",
+     "cn": "分析 IS–MP–PC 模型",
+     "notes": "courses/macro/l2.json",
+     "ps": null
+    },
+    {
+     "id": "l3",
+     "no": 3,
+     "title": "The Taylor Principle & Stability",
+     "cn": "Taylor 原则与稳定性",
+     "notes": "courses/macro/l3.json",
+     "ps": null
+    },
+    {
+     "id": "l4",
+     "no": 4,
+     "title": "The Zero Lower Bound & the Liquidity Trap",
+     "cn": "零利率下限与流动性陷阱",
+     "notes": "courses/macro/l4.json",
+     "ps": null
+    },
+    {
+     "id": "l5",
+     "no": 5,
+     "title": "Rational Expectations & Asset Prices",
+     "cn": "理性预期与资产价格",
+     "notes": "courses/macro/l5.json",
+     "ps": null
+    },
+    {
+     "id": "l6",
+     "no": 6,
+     "title": "Consumption, the RE–PIH & Asset Pricing",
+     "cn": "消费、理性预期持久收入假说与资产定价",
+     "notes": "courses/macro/l6.json",
+     "ps": null
+    }
+   ]
+  },
+  {
+   "id": "micro",
+   "name": "微观",
+   "full": "",
+   "lectures": []
+  },
+  {
+   "id": "econ",
+   "name": "计量",
+   "full": "",
+   "lectures": []
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>课程复习</title>
+<meta name="claude:search" content="手机上用的课程复习小应用，底部标签栏切换宏观、微观、计量和习题。每门课按讲次列出目录，展开后可看逐页讲解、Problem Set 和课后选择题，做题后弹出答案和解析，还有错题本。">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="课程复习">
+<meta name="theme-color" content="#111111">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header id="bar"><button id="back" aria-label="返回" hidden>‹</button><div class="bt"><div id="title">课程复习</div><div id="sub"></div></div></header>
+<main id="view"><p class="load">加载中…</p></main>
+<nav id="tabs" aria-label="课程"></nav>
+<div class="sheet" id="sheet" role="dialog" aria-live="polite"><div class="in"><p class="v"></p><div class="e"></div><div class="btns"><button class="cl" id="shc">关闭</button><button class="nx" id="shn">下一题</button></div></div></div>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.js"></script>
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/contrib/auto-render.min.js"></script>
+<script defer src="app.js"></script>
+</body>
+</html>
